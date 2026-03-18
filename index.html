@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./progress/progress.css">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="app">
+        <label>Progress</label>
+        <div class="mainContainer">
+            <div id="progressContainer"></div>
+            <div class="menu">
+                <label class="controlContainer">Value
+                    <input id="valueInput" type="number" min="0" max="100" value="60" step="1">
+                </label>
+                <label class="switch controlContainer"> Animate
+                    <input id="animateToggle" type="checkbox">
+                </label>
+                <label class="switch controlContainer">Hide
+                    <input id="hideToggle" type="checkbox">
+                </label>
+            </div>
+        </div>
+    </div>
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

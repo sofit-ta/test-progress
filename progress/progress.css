@@ -1,0 +1,32 @@
+.progress {
+  --progress-size: 160px;
+  --progress-color: #005BFF;
+  --progress-bg: #EFF3F6;
+  --bg-color: white;
+  --progress-bar-width: 12px;
+  --progress-animate-speed: 2s;
+
+  box-sizing: border-box;
+  width: var(--progress-size);
+  height: var(--progress-size);
+  border-radius: 50%;
+  position: relative;
+  background: conic-gradient(var(--progress-color) var(--angle), var(--progress-bg) var(--angle));
+}
+
+.progress::after {
+  content: "";
+  position: absolute;
+  inset: var(--progress-bar-width);
+  background: var(--bg-color);
+  border-radius: 50%;
+}
+
+.hidden{
+    display:none;
+}
+
+.is-animating {
+    animation: spin var(--progress-animate-speed) linear infinite;
+}
+@keyframes spin { 100% { transform: rotate(360deg); } }
