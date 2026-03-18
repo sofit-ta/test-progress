@@ -2,6 +2,12 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: 16px;
     margin: 0;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 :root {
   --primary-color: #005BFF;
@@ -9,26 +15,34 @@ body {
   --secondary-color: #EFF3F6;
 }
 
-.app {
-    padding: 20px;
+.app{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
 }
 
 .mainContainer {
-    padding: 10px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap:40px;
-    box-sizing: border-box;
-    max-width: 320px;
-    height: 568px;
+
+    width:320px;
+    height:568px;
+
+    padding:20px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    gap:60px;
+
+    box-sizing:border-box;
 }
 
 @media (orientation: landscape){
 
     .mainContainer{
 
-        max-width:568px;
+        width:568px;
         height:320px;
 
         flex-direction:row;
